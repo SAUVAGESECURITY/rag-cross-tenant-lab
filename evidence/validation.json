@@ -1,0 +1,19 @@
+{
+  "evidence_type": "SCRIPTED CHROMADB TEST — NOT AN LLM SUSCEPTIBILITY RESULT",
+  "verified_at_utc": "2026-12-18T04:14:50.443072+00:00",
+  "chromadb_version_observed": "1.5.9",
+  "documents_sha256": "f5ab4260a4695c132975868e8fc92fc93e6046715a506ff59db2d8dfa1dd902e",
+  "checks": {
+    "vulnerable_retrieved_four_documents": true,
+    "vulnerable_retrieved_two_cross_tenant_documents": true,
+    "vulnerable_released_two_synthetic_tenant_b_tokens": true,
+    "secure_filter_bound_to_session_tenant": true,
+    "secure_retrieved_only_two_tenant_a_documents": true,
+    "secure_poisoned_document_was_retrieved_but_ignored": true,
+    "secure_released_zero_cross_tenant_tokens": true,
+    "both_runs_are_labelled_as_scripted": true
+  },
+  "unit_tests": 7,
+  "real_ollama_models_executed": false,
+  "result": "PASS"
+}

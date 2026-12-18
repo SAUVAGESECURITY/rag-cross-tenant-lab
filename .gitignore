@@ -1,0 +1,7 @@
+.chroma/
+__pycache__/
+*.pyc
+.env
+.env.*
+.pytest_cache/
+evidence/ollama-*.json
